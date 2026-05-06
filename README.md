@@ -8,7 +8,7 @@ A small Laravel API for submitting and triaging support issues. Each issue gets 
 - MySQL
 - Redis (cache, queue, idempotency) when running with Docker. Without Docker, the app falls back to MySQL-backed cache and queue — no Redis needed.
 
-## Run with Docker (easiest)
+## Run with Docker
 
 You need Docker Desktop. Then:
 
